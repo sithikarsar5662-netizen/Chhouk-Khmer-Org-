@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chhouk Organic | ឈូកកម្ពុជា - Sacred Purity, Restored Balance</title>
+    <!-- Google Fonts for Professional Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1F382E; /* Deep Temple Green */
+            --primary-dark: #11211A;
+            --accent: #D4AF37; /* Royal Gold */
+            --accent-light: #F9F3DC; /* Soft Golden Cream */
+            --cream: #FAF7F2; /* Parchment Background */
+            --cream-card: #FFFFFF;
+            --text-main: #2C2C2C;
+            --text-muted: #666666;
+            --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--cream);
+            color: var(--text-main);
+            overflow-x: hidden;
+            line-height: 1.7;
+        }
+
+        /* Traditional Khmer Kbach Motif Top Bar */
+        .khmer-pattern-bar {
+            height: 10px;
+            background: linear-gradient(90deg, var(--primary), var(--accent), var(--primary), var(--accent));
+            background-size: 200% 100%;
+            animation: shimmer 6s linear infinite;
+            border-bottom: 2px solid #B8860B;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 200% 0%; }
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: rgba(250, 247, 242, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            border: 2px solid var(--accent);
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--primary);
+            box-shadow: 0 4px 10px rgba(212, 175, 55, 0.2);
+        }
+
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .logo-text h1 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.25rem;
+            color: var(--primary);
+            letter-spacing: 1px;
+        }
+
+        .logo-text span {
+            font-size: 0.75rem;
+            color: var(--accent);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 600;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        .lang-badge {
+            background: var(--accent-light);
+            color: var(--primary);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: 1px solid var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            padding: 6rem 2rem 5rem;
+            text-align: center;
+            background: radial-gradient(circle at center, #FFFFFF 0%, var(--cream) 100%);
+            overflow: hidden;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--accent-light);
+            color: var(--primary);
+            padding: 0.4rem 1.4rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4.2rem);
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero h2 span {
+            color: var(--accent);
+            font-style: italic;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto 2.5rem;
+            color: var(--text-muted);
+            font-size: 1.15rem;
+        }
+
+        /* Source of the Problem Section (The Motive) */
+        .problem-section {
+            max-width: 1100px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .problem-card {
+            background: var(--cream-card);
+            border-radius: 20px;
+            padding: 3rem;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            box-shadow: 0 15px 40px rgba(31, 56, 46, 0.05);
+            position: relative;
+        }
+
+        .problem-header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .problem-header h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .problem-header .khmer-sub {
+            color: var(--accent);
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .problem-col {
+            background: var(--cream);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .problem-col h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--primary);
+            margin-bottom: 0.8rem;
+        }
+
+        .problem-col p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        /* Traditional Khmer Decorative Divider */
+        .khmer-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin: 3rem auto;
+            color: var(--accent);
+        }
+
+        .khmer-divider::before, .khmer-divider::after {
+            content: "";
+            height: 1px;
+            width: 120px;
+            background: linear-gradient(90deg, transparent, var(--accent));
+        }
+
+        .khmer-divider::after {
+            background: linear-gradient(90deg, var(--accent), transparent);
+        }
+
+        /* Products Showcase Section */
+        .products-section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 2rem 5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .section-title h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .product-card {
+            background: var(--cream-card);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(31, 56, 46, 0.08);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 45px rgba(31, 56, 46, 0.15);
+            border-color: var(--accent);
+        }
+
+        .product-image-container {
+            height: 300px;
+            background: linear-gradient(135deg, #F4EFCB 0%, #E8E2BC 100%);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            border-bottom: 2px solid var(--accent);
+            overflow: hidden;
+        }
+
+        .product-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            transition: var(--transition);
+        }
+
+        .product-card:hover .product-image-container img {
+            transform: scale(1.05);
+        }
+
+        .product-tag {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: var(--primary);
+            color: var(--accent);
+            padding: 0.4rem 1rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border: 1px solid var(--accent);
+            z-index: 10;
+        }
+
+        .product-content {
+            padding: 2.2rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .product-title-group {
+            margin-bottom: 1.2rem;
+        }
+
+        .product-title-group h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .product-title-group .khmer-name {
+            font-size: 1.05rem;
+            color: #B8860B;
+            font-weight: 600;
+        }
+
+        .product-desc {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .advantages-box {
+            background: var(--cream);
+            border-radius: 10px;
+            padding: 1.2rem;
+            margin-bottom: 1.8rem;
+            border-left: 3px solid var(--accent);
+        }
+
+        .advantages-box h5 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary);
+            margin-bottom: 0.6rem;
+            font-weight: 700;
+        }
+
+        .advantages-list {
+            list-style: none;
+            font-size: 0.9rem;
+            color: var(--text-main);
+        }
+
+        .advantages-list li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 0.4rem;
+        }
+
+        .advantages-list li::before {
+            content: "◆";
+            color: var(--accent);
+            font-size: 0.7rem;
+            position: absolute;
+            left: 0;
+            top: 2px;
+        }
+
+        .btn-process {
+            width: 100%;
+            background-color: var(--primary);
+            color: #FFFFFF;
+            border: 2px solid var(--accent);
+            padding: 0.9rem 1rem;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-process:hover {
+            background-color: var(--accent);
+            color: var(--primary-dark);
+            transform: scale(1.02);
+        }
+
+        /* Process Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: rgba(17, 33, 26, 0.8);
+            backdrop-filter: blur(6px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: var(--transition);
+            padding: 1rem;
+        }
+
+        .modal-overlay.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .modal-container {
+            background: var(--cream-card);
+            width: 100%;
+            max-width: 750px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.3);
+            border: 2px solid var(--accent);
+            transform: translateY(20px);
+            transition: var(--transition);
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .modal-overlay.active .modal-container {
+            transform: translateY(0);
+        }
+
+        .modal-header {
+            background: var(--primary);
+            color: #FFFFFF;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        .modal-header h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: var(--accent-light);
+        }
+
+        .modal-close {
+            background: none;
+            border: none;
+            color: #FFFFFF;
+            font-size: 1.8rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .modal-close:hover {
+            color: var(--accent);
+        }
+
+        .modal-body {
+            padding: 2.5rem;
+            overflow-y: auto;
+            flex-grow: 1;
+        }
+
+        .process-timeline {
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 5px;
+            bottom: 5px;
+            width: 2px;
+            background: var(--accent);
+            opacity: 0.4;
+        }
+
+        .process-step {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .process-step:last-child {
+            margin-bottom: 0;
+        }
+
+        .process-dot {
+            position: absolute;
+            left: -2rem;
+            top: 2px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 3px solid var(--cream-card);
+            box-shadow: 0 0 0 2px var(--accent);
+        }
+
+        .process-step h4 {
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+            font-weight: 700;
+        }
+
+        .process-step p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--cream);
+            padding: 4rem 2rem 2rem;
+            border-top: 3px solid var(--accent);
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-col h4 {
+            font-family: 'Cinzel', serif;
+            color: var(--accent);
+            font-size: 1.1rem;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-col p, .footer-col li a {
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col li {
+            margin-bottom: 0.6rem;
+        }
+
+        .footer-col li a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            font-size: 0.85rem;
+            color: rgba(255,255,255,0.5);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero { padding: 4rem 1rem 3rem; }
+            .problem-card { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Traditional Khmer Motif Top Bar -->
+    <div class="khmer-pattern-bar"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <img src="https://i.pinimg.com/736x/b4/7e/73/b47e7375e19e92b577b306ecbe38ce74.jpg" alt="Chhouk Organic Logo">
+                </div>
+                <div class="logo-text">
+                    <h1>Chhouk Organic</h1>
+                    <span>ឈូកកម្ពុជា Organic</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#problem">Our Story</a></li>
+                <li><a href="#products">Products Collection</a></li>
+                <li><span class="lang-badge">ភាសាខ្មែរ / EN</span></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-badge">100% Cambodian Natural Heritage</div>
+        <h2>Sacred Purity, <span>Restored Balance</span></h2>
+        <p>Grown in pristine Cambodian waters, our organic lotus products combine ancient heritage wellness with modern elegance to heal your skin and body.</p>
+        
+        <div class="khmer-divider">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        </div>
+    </section>
+
+    <!-- The Source of the Problem Section -->
+    <section class="problem-section" id="problem">
+        <div class="problem-card">
+            <div class="problem-header">
+                <h3>The Modern Dilemma & Our Inspiration</h3>
+                <div class="khmer-sub">មូលហេតុដែលជំរុញឱ្យយើងបង្កើតផលិតផលធម្មជាតិ</div>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-col">
+                    <h4>The Chemical Reality in Skincare</h4>
+                    <p>Modern commercial skincare products are often packed with synthetic fragrances, parabens, and harsh chemical compounds that irritate delicate skin barriers, leading to long-term sensitivity and premature aging.</p>
+                </div>
+                <div class="problem-col">
+                    <h4>Dietary Intolerances & Processed Foods</h4>
+                    <p>The widespread rise in gluten sensitivity and digestive inflammation from heavily refined, chemical-laden food options made it exceptionally difficult to find pure, wholesome ingredients that honor traditional nutrition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Showcase Section -->
+    <section class="products-section" id="products">
+        <div class="section-title">
+            <h3>Our Organic Lotus Line</h3>
+            <p>Explore our premium offerings, crafted for natural wellness and beauty.</p>
+        </div>
+
+        <div class="products-grid">
+            
+            <!-- Product 1: Lotus Flour -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <span class="product-tag">500g Glass Jar</span>
+                    <img src="https://i.pinimg.com/736x/88/cd/84/88cd84ec74c045b630c20a81643b7363.jpg" alt="Lotus Flour Product">
+                </div>
+                <div class="product-content">
+                    <div class="product-title-group">
+                        <h4>Lotus Flour</h4>
+                        <div class="khmer-name">ម្សៅឈូកធម្មជាតិ</div>
+                    </div>
+                    <p class="product-desc">A premium, nutritious gluten-free flour milled from pristine organic lotus seeds, perfect for delicate traditional recipes and modern baking.</p>
+                    
+                    <div class="advantages-box">
+                        <h5>Key Advantages</h5>
+                        <ul class="advantages-list">
+                            <li>100% naturally gluten-free & easily digestible</li>
+                            <li>Rich in essential plant protein and minerals</li>
+                            <li>Pure organic nourishment without additives</li>
+                        </ul>
+                    </div>
+
+                    <button class="btn-process" onclick="openProcessModal('flour')">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        Tap to View Production Process
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 2: Organic Lotus Face Mask -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <span class="product-tag">25g Eco Pouch</span>
+                    <img src="https://i.pinimg.com/736x/35/ca/0c/35ca0c1044c74b5276556c12497a1dc9.jpg" alt="Organic Lotus Face Mask Product">
+                </div>
+                <div class="product-content">
+                    <div class="product-title-group">
+                        <h4>Organic Lotus Face Mask</h4>
+                        <div class="khmer-name">ម៉ាសបិទមុខ សារធាតុធម្មជាតិ</div>
+                    </div>
+                    <p class="product-desc">Rejuvenating natural face treatment packed with active lotus seed botanical nutrients to hydrate, brighten, and soothe sensitive skin barriers.</p>
+                    
+                    <div class="advantages-box">
+                        <h5>Key Advantages</h5>
+                        <ul class="advantages-list">
+                            <li>Deep botanical hydration and pore tightening</li>
+                            <li>Anti-aging antioxidants from lotus extracts</li>
+                            <li>Completely chemical-free safe formula</li>
+                        </ul>
+                    </div>
+
+                    <button class="btn-process" onclick="openProcessModal('mask')">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        Tap to View Production Process
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product 3: Premium Dried Lotus Embryo Tea -->
+            <div class="product-card">
+                <div class="product-image-container">
+                    <span class="product-tag">50g Sealed Pack</span>
+                    <img src="https://i.pinimg.com/736x/55/b1/b9/55b1b952fce018f9ba5d62effe505256.jpg" alt="Dried Lotus Embryo Tea Product">
+                </div>
+                <div class="product-content">
+                    <div class="product-title-group">
+                        <h4>Dried Lotus Embryo Tea</h4>
+                        <div class="khmer-name">តែបណ្តូលឈូក • Premium Tea</div>
+                    </div>
+                    <p class="product-desc">A soothing, aromatic herbal infusion harvested from hand-selected green lotus embryos known for natural calming and restful sleep support.</p>
+                    
+                    <div class="advantages-box">
+                        <h5>Key Advantages</h5>
+                        <ul class="advantages-list">
+                            <li>Promotes deep relaxation and healthy sleep cycles</li>
+                            <li>Natural body detoxifier and balancer</li>
+                            <li>Pure antioxidant-rich herbal infusion</li>
+                        </ul>
+                    </div>
+
+                    <button class="btn-process" onclick="openProcessModal('tea')">
+                        <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        Tap to View Production Process
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Process Modal Template -->
+    <div class="modal-overlay" id="processModal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3 id="modalTitle">Production Process</h3>
+                <button class="modal-close" onclick="closeProcessModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="process-timeline" id="modalTimelineContent">
+                    <!-- Dynamic Step Content loaded via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Chhouk Organic (ឈូកកម្ពុជា)</h4>
+                <p>Rooted in Cambodian tradition, committed to pristine organic quality, sustainability, and authentic wellness for modern living.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#problem">Our Story & Origin</a></li>
+                    <li><a href="#products">Products Collection</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Certified Purity</h4>
+                <p>Proudly grown, harvested, and packaged in the Kingdom of Cambodia following traditional sustainable farming practices.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Chhouk Organic. All rights reserved. Crafted with Khmer artistic heritage and professional elegance.
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        const processData = {
+            flour: {
+                title: "Lotus Flour Production Process (ដំណើរការផលិតម្សៅឈូក)",
+                steps: [
+                    { title: "1. Hand-Harvesting Organic Seeds", desc: "Mature lotus seed pods are sustainably harvested by hand from certified organic ponds in Cambodia." },
+                    { title: "2. Traditional Sun-Drying & Shelling", desc: "Raw seeds undergo natural sun drying before outer hard shells and bitter green embryos are extracted." },
+                    { title: "3. Precision Stone Milling", desc: "Cleaned white lotus seeds are ground using fine stone milling technology to preserve all natural nutrients." },
+                    { title: "4. Hygiene Sealing", desc: "The refined flour is packed into airtight glass containers to protect freshness and eliminate preservatives." }
+                ]
+            },
+            mask: {
+                title: "Organic Lotus Face Mask Process (ដំណើរការផលិតម៉ាសបិទមុខធម្មជាតិ)",
+                steps: [
+                    { title: "1. Botanical Selection", desc: "Selecting high-grade organic lotus seed extracts rich in active flavonoids and nourishing amino acids." },
+                    { title: "2. Gentle Cold-Press Extraction", desc: "Using advanced cold-press methods to capture active anti-aging and moisturizing properties." },
+                    { title: "3. Sterile Formula Blending", desc: "Blended with pure organic ingredients under strict hygienic laboratory conditions." },
+                    { title: "4. Eco-Friendly Pouch Packaging", desc: "Sealed in protective kraft pouches designed to maintain organic integrity and prevent oxidation." }
+                ]
+            },
+            tea: {
+                title: "Dried Lotus Embryo Tea Process (ដំណើរការផលិតតែបណ្តូលឈូក)",
+                steps: [
+                    { title: "1. Morning Embryo Extraction", desc: "Green lotus embryos are expertly hand-extracted from fresh lotus seeds at early dawn." },
+                    { title: "2. Controlled Low-Heat Drying", desc: "Embryos are gently dried at low temperatures to protect active calming components and rich aroma." },
+                    { title: "3. Aroma & Purity Inspection", desc: "Rigorous quality checks ensure only whole, fragrant, premium embryos make it into the final batch." },
+                    { title: "4. Sealed Packaging", desc: "Packaged securely in transparent pouches to protect against moisture and preserve natural fragrance." }
+                ]
+            }
+        };
+
+        function openProcessModal(productKey) {
+            const data = processData[productKey];
+            document.getElementById('modalTitle').innerText = data.title;
+            
+            let timelineHTML = '';
+            data.steps.forEach(step => {
+                timelineHTML += `
+                    <div class="process-step">
+                        <div class="process-dot"></div>
+                        <h4>${step.title}</h4>
+                        <p>${step.desc}</p>
+                    </div>
+                `;
+            });
+            
+            document.getElementById('modalTimelineContent').innerHTML = timelineHTML;
+            document.getElementById('processModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProcessModal() {
+            document.getElementById('processModal').classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('processModal');
+            if (event.target === modal) {
+                closeProcessModal();
+            }
+        }
+    </script>
+</body>
+</html>
